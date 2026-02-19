@@ -6,7 +6,7 @@
 /*   By: ststepan <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/15 12:58:13 by ststepan          #+#    #+#             */
-/*   Updated: 2026/02/17 21:43:26 by ststepan         ###   ########.fr       */
+/*   Updated: 2026/02/18 19:31:02 by ststepan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ static int	ft_determinant(const char format, va_list arg)
 	else if (format == 'u')
 		count += ft_putunix(va_arg(arg, unsigned int));
 	else if (format == 'x')
-		count += ft_puthex(va_arg(arg, unsigned int), 'x');
+		count += ft_puthex(va_arg(arg, unsigned long), 'x');
 	else if (format == 'X')
 		count += ft_puthex(va_arg(arg, unsigned int), 'X');
 	else if (format == '%')

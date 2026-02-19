@@ -6,13 +6,13 @@
 /*   By: ststepan <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/17 19:28:09 by ststepan          #+#    #+#             */
-/*   Updated: 2026/02/17 19:49:29 by ststepan         ###   ########.fr       */
+/*   Updated: 2026/02/18 19:30:09 by ststepan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	ft_puthex(unsigned int n, char c)
+int	ft_puthex(unsigned long n, char c)
 {
 	int		count;
 	char	*base;

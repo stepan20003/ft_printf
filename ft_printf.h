@@ -22,7 +22,7 @@ int	ft_putchar(char c);
 int	ft_putstr(char *s);
 int	ft_putnbr(int n);
 int	ft_putunix(unsigned int n);
-int	ft_puthex(unsigned int n, char format);
+int	ft_puthex(unsigned long n, char format);
 int	ft_putptr(void *ptr);
 
 #endif
